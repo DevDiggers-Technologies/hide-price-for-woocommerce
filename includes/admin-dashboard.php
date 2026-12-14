@@ -93,6 +93,9 @@ if ( ! class_exists( 'DDWCHPG_Admin_Dashboard' ) ) {
 				'slug'        => 'ddwchpg-dashboard',
 				'plugin_name' => self::ddwchpg_get_logo() . esc_html__( 'Hide Price', 'devdiggers-hide-price-for-woocommerce' ),
 				'upgrade_url' => 'https://devdiggers.com/product/woocommerce-hide-price-for-guest/',
+				'search'      => [
+					'placeholder' => esc_html__( 'Search settings, like hidden price text, button or excluded products', 'devdiggers-hide-price-for-woocommerce' ),
+				],
 				'menus'       => [
 					'dashboard'     => [
 						'label'    => esc_html__( 'Dashboard', 'devdiggers-hide-price-for-woocommerce' ),
