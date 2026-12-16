@@ -85,6 +85,9 @@ npm run build:release           # zip for WordPress.org (dev files such as src/ 
 
 ## Changelog
 
+### 1.1.1
+- Fixed: With a DevDiggers Pro plugin active, the site could stop with "Class DevDiggers_Notifications not found" or "Call to undefined function ddfw_register_plugin_for_updates()" when this plugin carried a newer DevDiggers framework than the Pro plugin. The Pro plugin's framework now always runs when one is active (DevDiggers framework 1.3.2).
+
 ### 1.1.0
 - Added: AI assistants (MCP). Ask Claude, ChatGPT, Cursor, VS Code or any MCP client which products hide their price, why a product's price is hidden or shown for a role, and how often the replacement button is clicked, with a Hidden price audit prompt.
 - Added: An optional AI tool to set a product's Price visibility override (always hide, always show or follow the settings). It stays off until you turn on Allow changes.
