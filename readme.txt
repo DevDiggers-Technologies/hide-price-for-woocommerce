@@ -9,7 +9,7 @@ Tested up to: 7.2
 Requires PHP: 7.4
 WC requires at least: 9.0
 WC tested up to: 11.2
-Stable tag: 1.1.0
+Stable tag: 1.1.1
 License: GPLv3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -285,6 +285,9 @@ Two third party libraries used by the admin screens ship unmodified under the MI
 
 == Changelog ==
 
+= 1.1.1 =
+* Fixed: With a DevDiggers Pro plugin active, the site could stop with "Class DevDiggers_Notifications not found" or "Call to undefined function ddfw_register_plugin_for_updates()" when this plugin carried a newer DevDiggers framework than the Pro plugin. The Pro plugin's framework now always runs when one is active (DevDiggers framework 1.3.2).
+
 = 1.1.0 =
 * Added: AI assistants (MCP). Ask Claude, ChatGPT, Cursor, VS Code or any MCP client which products hide their price, why a product's price is hidden or shown for a role, and how often the replacement button is clicked, with a Hidden price audit prompt.
 * Added: An optional AI tool to set a product's Price visibility override (always hide, always show or follow the settings). It stays off until you turn on Allow changes.
@@ -309,6 +312,9 @@ Two third party libraries used by the admin screens ship unmodified under the MI
 * Translation ready, with WPML support for the price text, button text and custom URL.
 
 == Upgrade Notice ==
+
+= 1.1.1 =
+Fixes a fatal error on sites that also run a DevDiggers Pro plugin. Recommended update.
 
 = 1.1.0 =
 Adds AI assistants (MCP) and the DevDiggers framework 1.3.0.
