@@ -5,7 +5,7 @@ msgstr ""
 "Project-Id-Version: DevDiggers Hide Price for WooCommerce 1.1.0\n"
 "Report-Msgid-Bugs-To: "
 "https://wordpress.org/support/plugin/devdiggers-hide-price-for-woocommerce\n"
-"POT-Creation-Date: 2026-11-24 18:08:33+00:00\n"
+"POT-Creation-Date: 2026-12-16 11:04:50+00:00\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -36,11 +36,11 @@ msgstr ""
 msgid "DevDiggers Hide Price for WooCommerce"
 msgstr ""
 
-#: functions.php:124 includes/admin-dashboard.php:98
+#: functions.php:124 includes/admin-dashboard.php:101
 msgid "Dashboard"
 msgstr ""
 
-#: functions.php:126 includes/admin-dashboard.php:113
+#: functions.php:126 includes/admin-dashboard.php:116
 msgid "Configuration"
 msgstr ""
 
@@ -150,7 +150,7 @@ msgstr ""
 msgid "Audience"
 msgstr ""
 
-#: includes/admin/setup-wizard.php:74 includes/admin-dashboard.php:122
+#: includes/admin/setup-wizard.php:74 includes/admin-dashboard.php:125
 msgid "Display"
 msgstr ""
 
@@ -315,88 +315,92 @@ msgstr ""
 msgid "Hide Price"
 msgstr ""
 
-#: includes/admin-dashboard.php:103
+#: includes/admin-dashboard.php:97
+msgid "Search settings, like hidden price text, button or excluded products"
+msgstr ""
+
+#: includes/admin-dashboard.php:106
 msgid "Rules"
 msgstr ""
 
-#: includes/admin-dashboard.php:108
+#: includes/admin-dashboard.php:111
 msgid "Quote Requests"
 msgstr ""
 
-#: includes/admin-dashboard.php:117
+#: includes/admin-dashboard.php:120
 msgid "General"
 msgstr ""
 
-#: includes/admin-dashboard.php:152
+#: includes/admin-dashboard.php:155
 msgid "Hide prices with as many rules as your catalog needs, in Pro"
 msgstr ""
 
-#: includes/admin-dashboard.php:153
+#: includes/admin-dashboard.php:156
 msgid ""
 "Free hides prices on your whole store or on the products and categories you "
 "pick. Pro adds a rules engine, so wholesale ranges, members-only lines and "
 "launch previews each get their own audience, message and button."
 msgstr ""
 
-#: includes/admin-dashboard.php:155
+#: includes/admin-dashboard.php:158
 msgid ""
 "Match products by tag, type, price, stock, sale, featured, rating, reviews "
 "and published date"
 msgstr ""
 
-#: includes/admin-dashboard.php:156
+#: includes/admin-dashboard.php:159
 msgid "Combine conditions with ALL or ANY, and order rules by priority"
 msgstr ""
 
-#: includes/admin-dashboard.php:157
+#: includes/admin-dashboard.php:160
 msgid "A different audience, price text, button and link for every rule"
 msgstr ""
 
-#: includes/admin-dashboard.php:158
+#: includes/admin-dashboard.php:161
 msgid ""
 "Schedule a rule with start and end dates, for example to reveal prices at a "
 "launch"
 msgstr ""
 
-#: includes/admin-dashboard.php:159
+#: includes/admin-dashboard.php:162
 msgid "Duplicate, pause and reactivate rules in one click"
 msgstr ""
 
-#: includes/admin-dashboard.php:175
+#: includes/admin-dashboard.php:178
 msgid "Turn hidden prices into quote requests, with Pro"
 msgstr ""
 
-#: includes/admin-dashboard.php:176
+#: includes/admin-dashboard.php:179
 msgid ""
 "Visitors who will not log in still want a price. Pro swaps the button for a "
 "\"Request a Quote\" form and keeps every request in an inbox here."
 msgstr ""
 
-#: includes/admin-dashboard.php:178
+#: includes/admin-dashboard.php:181
 msgid "A quote form in a popup: name, email, phone, quantity and message"
 msgstr ""
 
-#: includes/admin-dashboard.php:179
+#: includes/admin-dashboard.php:182
 msgid ""
 "Every request listed with search, statuses (new, replied, closed) and bulk "
 "actions"
 msgstr ""
 
-#: includes/admin-dashboard.php:180
+#: includes/admin-dashboard.php:183
 msgid ""
 "Email alerts to your team, a copy to the customer, and replies that go "
 "straight to them"
 msgstr ""
 
-#: includes/admin-dashboard.php:181
+#: includes/admin-dashboard.php:184
 msgid "Spam protection with a honeypot and a per-visitor rate limit"
 msgstr ""
 
-#: includes/admin-dashboard.php:232
+#: includes/admin-dashboard.php:235
 msgid "Five star review"
 msgstr ""
 
-#: includes/admin-dashboard.php:235
+#: includes/admin-dashboard.php:238
 #. translators: %s: star rating link.
 msgid ""
 "If DevDiggers Hide Price for WooCommerce is working well for you, please "

@@ -16,6 +16,8 @@ Hides WooCommerce prices and the Add to Cart button from guests or any user role
 
 This is the free edition of [Hide Price Pro](https://devdiggers.com/product/woocommerce-hide-price-for-guest/). Pro adds the rules engine, request a quote, country rules and conversion analytics.
 
+[Watch the plugin video on YouTube](https://www.youtube.com/watch?v=R8cCR52OO4Y)
+
 ## Features
 
 - Audience: guests (pseudo role `ddwchpg_guest`) plus any registered role.
