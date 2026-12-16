@@ -268,16 +268,6 @@ The bundled DevDiggers framework, which draws the admin screens, connects to the
 
 The services above are provided by DevDiggers. By using them you agree to the DevDiggers Terms and Conditions (https://devdiggers.com/terms-and-conditions/) and Privacy Policy (https://devdiggers.com/privacy-policy/).
 
-**3. Gravatar (avatar images)**
-
-* What it is: Gravatar, the avatar service operated by Automattic.
-* What it is used for: WordPress core's `get_avatar_url()` shows the logged in administrator's avatar in the plugin dashboard header. This is standard WordPress behaviour.
-* When data is sent: Only when a logged in administrator opens the plugin dashboard and avatars are enabled under Settings > Discussion. Turning avatars off there stops the request.
-* What data is sent: A hash of the administrator's email address inside the image URL, plus the usual request data such as IP address and user agent.
-* Endpoint: https://secure.gravatar.com/avatar/
-* Terms of Service: https://automattic.com/terms/
-* Privacy Policy: https://automattic.com/privacy/
-
 This plugin contains no licence checks, no update checks and no telemetry.
 
 == Source code and build tools ==
