@@ -23,6 +23,8 @@ Hide Price for WooCommerce is a free **[WooCommerce hide price plugin](https://d
 
 A hidden price is also removed from the product's schema markup and from WooCommerce Store API responses used by block themes, and protected products cannot be added to the cart, so the price stays hidden everywhere the plugin hides it.
 
+https://www.youtube.com/watch?v=R8cCR52OO4Y
+
 = Quick links =
 
 * [Free Demo](https://demo.devdiggers.com/hide-price-for-woocommerce/)
@@ -297,7 +299,8 @@ Two third party libraries used by the admin screens ship unmodified under the MI
 * Added: AI assistants (MCP). Ask Claude, ChatGPT, Cursor, VS Code or any MCP client which products hide their price, why a product's price is hidden or shown for a role, and how often the replacement button is clicked, with a Hidden price audit prompt.
 * Added: An optional AI tool to set a product's Price visibility override (always hide, always show or follow the settings). It stays off until you turn on Allow changes.
 * Added: DevDiggers Plugins > AI & MCP page. Connect Claude, ChatGPT, Claude Code, Codex, Cursor, VS Code or any MCP client by signing in and clicking Allow in WordPress, with nothing to copy. Turn each plugin and each write tool on or off, try tools in the Try panel and check the activity log.
-* Improved: Updated the DevDiggers framework to 1.3.0. On edit screens the title bar with Save stays visible while you scroll on desktop.
+* Added: A Search button in the plugin header (or press Ctrl/Cmd + K) that finds settings such as the hidden price text, the button or excluded products from any plugin screen.
+* Improved: Updated the DevDiggers framework to 1.3.1. On edit screens the title bar with Save stays visible while you scroll on desktop.
 * Improved: The plugin zip no longer includes the development source and build files. The full source stays in the public GitHub repository.
 * Fixed: Charts and pickers no longer break when a theme or plugin replaces the shared select2 script.
 
